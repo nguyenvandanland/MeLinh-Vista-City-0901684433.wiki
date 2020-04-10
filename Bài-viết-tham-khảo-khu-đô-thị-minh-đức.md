@@ -1,0 +1,1 @@
+tham khảo nguồn [khu đô thị minh đức](https://medium.com/@nguyenvandan.land/m%C3%AA-linh-vista-city-minh-%C4%91%E1%BB%A9c-0901684433-3be7c314cb7c) đọc để tìm hiểu nhé
